@@ -14,7 +14,6 @@ It serves APIs for fetching **currency exchange rates**, **timezones**, and rela
 - Node.js
 - Express.js
 - Axios (for API requests)
-- (Optional) MongoDB / Database if extended
 
 ---
 
